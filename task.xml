@@ -179,6 +179,10 @@
             <manifest-digest sha256new="PLTFEJ3PPGF3OKSPQ5CGIYVOPE6J4YTOL2G4LKHI5SVQSV2YHRHA"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_darwin_arm64.tar.gz" size="15770964"/>
         </implementation>
+        <implementation id="3.55.0-Darwin-aarch64" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="JZ7EX36NOXIKMD32HKHG6TBRZU5SYJTREWWYKZPKDH6L4ZL6MN7Q"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_darwin_arm64.tar.gz" size="17458443"/>
+        </implementation>
     </group>
     <group arch="Darwin-x86_64">
         <command name="run" path="task"/>
@@ -353,6 +357,10 @@
         <implementation id="3.54.0-Darwin-x86_64" released="2026-10-01" version="3.54.0">
             <manifest-digest sha256new="63YVRIOE6XLLYYNZAMFVRRUPBHTAOFRVVNKDQBZYHF4PM2UWBH7Q"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_darwin_amd64.tar.gz" size="17017543"/>
+        </implementation>
+        <implementation id="3.55.0-Darwin-x86_64" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="Y7OCTWCQAZPKYMX3FSZAYOMSVT323PE4PYKIJAC262SYL7K33WEQ"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_darwin_amd64.tar.gz" size="18835004"/>
         </implementation>
     </group>
     <group arch="FreeBSD-aarch64">
@@ -529,6 +537,10 @@
             <manifest-digest sha256new="MMTHGNFQEL42ZX3QBJLFDF4KWBTH6T2DIGTWU5N7YD4YPSBI4LDA"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_freebsd_arm64.tar.gz" size="14901845"/>
         </implementation>
+        <implementation id="3.55.0-FreeBSD-aarch64" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="O3ZXEFSYNIB7BQINP2R77R6D57FZBFJBVPGBXO64B6JQ6H6TU5EQ"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_freebsd_arm64.tar.gz" size="16529577"/>
+        </implementation>
     </group>
     <group arch="FreeBSD-armv6l">
         <command name="run" path="task"/>
@@ -703,6 +715,10 @@
         <implementation id="3.54.0-FreeBSD-armv6l" released="2026-10-01" version="3.54.0">
             <manifest-digest sha256new="TJ6FTFZCWFZBRQKQHU3EWLUVCZICFUDCJMDSHRZIXMFT3WFO52IQ"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_freebsd_arm.tar.gz" size="15505045"/>
+        </implementation>
+        <implementation id="3.55.0-FreeBSD-armv6l" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="SPA2KIKJ6V4ZXLZ7SWM4DBIVS3RDTPYUOO3LPSPAAH2G6HVCT3LQ"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_freebsd_arm.tar.gz" size="17199990"/>
         </implementation>
     </group>
     <group arch="FreeBSD-i386">
@@ -879,6 +895,10 @@
             <manifest-digest sha256new="ETYMZ5RYBTUQTC7SW3W27DYSXAJRTC6ICTAEIUKOAZ35TSRR5NPQ"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_freebsd_386.tar.gz" size="15417594"/>
         </implementation>
+        <implementation id="3.55.0-FreeBSD-i386" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="BDMVUODPPMXME6GSA2CJENBYNTTW723BWXXZU5BCNXCEGFZ6MUZA"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_freebsd_386.tar.gz" size="17092243"/>
+        </implementation>
     </group>
     <group arch="FreeBSD-x86_64">
         <command name="run" path="task"/>
@@ -1053,6 +1073,10 @@
         <implementation id="3.54.0-FreeBSD-x86_64" released="2026-10-01" version="3.54.0">
             <manifest-digest sha256new="PPWDIANN3L2B274ZOT7MY6QAA53W4Q5N6D4BJY36FJNWFA546DVQ"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_freebsd_amd64.tar.gz" size="16534060"/>
+        </implementation>
+        <implementation id="3.55.0-FreeBSD-x86_64" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="ZO2VL7RUMKJGTU5KAGZYIDRRCUXJJBKDROD6EPOVZFISB6MNWBVQ"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_freebsd_amd64.tar.gz" size="18324948"/>
         </implementation>
     </group>
     <group arch="Linux-aarch64">
@@ -1229,6 +1253,10 @@
             <manifest-digest sha256new="PVNLXNXM5YFIAQJT34DZOAQZDC3L2MI4BTWCHZWIB2OHIMPAWEZQ"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_linux_arm64.tar.gz" size="14937073"/>
         </implementation>
+        <implementation id="3.55.0-Linux-aarch64" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="65IPEHEISZYJRIBLTCX3VIGR7UYLTD6NMFBIJVMM3OXTXWISLFWQ"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_linux_arm64.tar.gz" size="16560898"/>
+        </implementation>
     </group>
     <group arch="Linux-armv6l">
         <command name="run" path="task"/>
@@ -1403,6 +1431,10 @@
         <implementation id="3.54.0-Linux-armv6l" released="2026-10-01" version="3.54.0">
             <manifest-digest sha256new="DT7M2PICNW6GWHMPVTL4UHAYJXL32PV37JLAIAMSF7D6RGSXS2LA"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_linux_arm.tar.gz" size="15543202"/>
+        </implementation>
+        <implementation id="3.55.0-Linux-armv6l" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="4RVYRTY523HPTRVEMCLDW5UNCAHC43N5TSIKW37HWTEI6LWIW36Q"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_linux_arm.tar.gz" size="17232920"/>
         </implementation>
     </group>
     <group arch="Linux-i386">
@@ -1579,6 +1611,10 @@
             <manifest-digest sha256new="XU564JYDGWHBWJT6V5L25E3YIC7UO4R7CJMIH2OATNHKR2KILKOA"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_linux_386.tar.gz" size="15470165"/>
         </implementation>
+        <implementation id="3.55.0-Linux-i386" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="2QHV4XFQQQZ7M77R3MWIFF4DDRZX22IOMUQY2CMNTIUQJ5MWL6TA"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_linux_386.tar.gz" size="17154745"/>
+        </implementation>
     </group>
     <group arch="Linux-x86_64">
         <command name="run" path="task"/>
@@ -1754,6 +1790,10 @@
             <manifest-digest sha256new="4IUTK7CEBRK2JKOVALKXZ4S4FNETPGDGWDSXA5INQR3LMUIWVNUQ"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_linux_amd64.tar.gz" size="16571251"/>
         </implementation>
+        <implementation id="3.55.0-Linux-x86_64" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="U2J5OVHTCGVKO5LDO22WBS2S4QQN3JALNDG4WE5HZ7V254XQBDXQ"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_linux_amd64.tar.gz" size="18363974"/>
+        </implementation>
     </group>
     <group arch="Windows-aarch64">
         <command name="run" path="task.exe"/>
@@ -1928,6 +1968,10 @@
         <implementation id="3.54.0-Windows-aarch64" released="2026-10-01" version="3.54.0">
             <manifest-digest sha256new="D5VLFENXBIOWH3CVWMLIENFJ5M5BYDHPOO5Z6IAJANOKQICDRAGA"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_windows_arm64.zip" size="15113687"/>
+        </implementation>
+        <implementation id="3.55.0-Windows-aarch64" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="WSBMDOLHKDNCQC5L65YPQ34NJTKBTUDAC7HT3CIFYJXKUVHSW3TA"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_windows_arm64.zip" size="16736213"/>
         </implementation>
     </group>
     <group arch="Windows-armv6l">
@@ -2251,6 +2295,10 @@
             <manifest-digest sha256new="MCBNBG2I6IQWHHFNNQLX4YYWOSMZ3TZ3OFMDNT33QK26DKTJVSMA"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_windows_386.zip" size="16287419"/>
         </implementation>
+        <implementation id="3.55.0-Windows-i386" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="QD5EWSJ52BTDF57QYRBQ24TGFKQIB3VKG24IFGFNR4T3A5GUATVA"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_windows_386.zip" size="18021355"/>
+        </implementation>
     </group>
     <group arch="Windows-x86_64">
         <command name="run" path="task.exe"/>
@@ -2426,10 +2474,14 @@
             <manifest-digest sha256new="CSQBKHSUSGX56JMJGOVQZKDP76REDPA3UIEYJFGBLQWPMO6D2QXQ"/>
             <archive href="https://github.com/go-task/task/releases/download/v3.54.0/task_windows_amd64.zip" size="17023230"/>
         </implementation>
+        <implementation id="3.55.0-Windows-x86_64" released="2026-12-01" version="3.55.0">
+            <manifest-digest sha256new="VPEBG5EXGK3EDFJM76RVA2C2DGVBYWWTLOXSKJAR5HFWTPUVOJ5Q"/>
+            <archive href="https://github.com/go-task/task/releases/download/v3.55.0/task_windows_amd64.zip" size="18861146"/>
+        </implementation>
     </group>
 </interface>
 <!-- Base64 Signature
-iHUEABYKAB0WIQR/4nwHEMWMzC8lkoJ10fc8u8mviAUCasTDvgAKCRB10fc8u8mviLCcAP9oSHOr
-Hh9v2TvaM9Hk9qa5OIVdOP8kUh06J0Z+/MGkwAEAlVawk1w7w3av5D8gRhtmTRV5N7iLBal6T7EQ
-rgIdeQ4=
+iHUEABYKAB0WIQR/4nwHEMWMzC8lkoJ10fc8u8mviAUCaxPtFwAKCRB10fc8u8mviOm9AP9T82jX
+AJvw97GooHkMm7f5Zilolbp71oF5FSQte6pKxgD9ExJmzBuN4JSQ7mjCANQKmGsoylGuJJ5Tk9Iw
+nKbgjgU=
 -->

@@ -57,6 +57,10 @@
             <manifest-digest sha256new="KHJHK7S54H2RK2HE4P4DYXE2DHN7QZRZFXNTJRICQLWLMHXE3EJQ"/>
             <file href="https://github.com/composer/composer/releases/download/2.2.33/composer.phar" size="2441650" dest="composer.phar" executable="false"/>
         </implementation>
+        <implementation id="2.2.34" released="2026-12-09" version="2.2.34">
+            <manifest-digest sha256new="V63U4C6JN2EEEHGL3KONAV23RTDMPUYWLSKE3ZF2UXSEE2RWFUYA"/>
+            <file href="https://github.com/composer/composer/releases/download/2.2.34/composer.phar" size="2440934" dest="composer.phar" executable="false"/>
+        </implementation>
         <implementation id="2.7.0" released="2024-02-08" version="2.7.0">
             <manifest-digest sha256new="25RFAMYFWWBY7IHPUEMETGN4Y62QK2ZKLG3UKKLVR5NUC6QT5IPQ"/>
             <file href="https://github.com/composer/composer/releases/download/2.7.0/composer.phar" size="2899149" dest="composer.phar" executable="false"/>
@@ -233,10 +237,14 @@
             <manifest-digest sha256new="TD7Q3TJMVAKNTHMRX6NKLQ2B5PWRRCIZN66ANRU362H46MXMNKVQ"/>
             <file href="https://github.com/composer/composer/releases/download/2.11.3/composer.phar" size="3820169" dest="composer.phar" executable="false"/>
         </implementation>
+        <implementation id="2.11.4" released="2026-12-09" version="2.11.4">
+            <manifest-digest sha256new="GIBRKCN3AA53B7VPJGWWFBUWWSNNAS2UYJAF4CEOB5XINXPTW4JA"/>
+            <file href="https://github.com/composer/composer/releases/download/2.11.4/composer.phar" size="3846884" dest="composer.phar" executable="false"/>
+        </implementation>
     </group>
 </interface>
 <!-- Base64 Signature
-iHUEABYKAB0WIQR/4nwHEMWMzC8lkoJ10fc8u8mviAUCawvpJwAKCRB10fc8u8mviCNEAP49NgsO
-FNC7J+ML7etIpJX4eJcAZ0RFbTstOBPSDGuCHwEA/lgCypvY5v8sEkknP2SuFxgVcbAMlOX1bVgH
-9mpbMQU=
+iHUEABYKAB0WIQR/4nwHEMWMzC8lkoJ10fc8u8mviAUCax/yZgAKCRB10fc8u8mviDZdAP9p7L/Z
+tBNTYkhPrG7hcUcgFQYSGUx5KfIe7FyMagY3WQEAzPDoLqdX1Uh8f5TiJq4iCEOXWSN/TdA7PRHF
+RFiDVg8=
 -->

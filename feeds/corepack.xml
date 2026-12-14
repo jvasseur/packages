@@ -421,5 +421,9 @@
             <manifest-digest sha256new="APR7TUDEVOEUT3AAR5QP4JBOQWQAQV4TS5ATJMFBJ4D7YHRNK7CA"/>
             <archive href="https://registry.npmjs.org/corepack/-/corepack-0.36.0.tgz" size="127543" extract="package"/>
         </implementation>
+        <implementation id="0.37.0" released="2026-12-05" version="0.37.0">
+            <manifest-digest sha256new="6YY7KMNWSN73J2OFW6KLFJRM4EWS3ZLQPSJWB2G2F4O7K4MALPDA"/>
+            <archive href="https://registry.npmjs.org/corepack/-/corepack-0.37.0.tgz" size="115242" extract="package"/>
+        </implementation>
     </group>
 </interface>
